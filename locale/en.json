@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent teamwork by default",
+    "description": "New root Sessions start with Agent teamwork enabled, so the shared task board and the team coordination tools are available from the first step. Resumed Sessions keep their saved switch, and each conversation's Enable agent teamwork toggle still turns it off. Costs no model context by itself; shared tasks and coordination add tokens only when a turn uses them."
+  }
+}

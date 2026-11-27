@@ -1,0 +1,55 @@
+{
+  "name": "@xiaozou-wine/agent-team-default-on",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness bundle: new root Sessions start with Agent teamwork enabled instead of off",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek",
+    "deepseek-harness",
+    "agent-team",
+    "teamwork",
+    "subagent",
+    "shared-tasks"
+  ],
+  "homepage": "https://github.com/xiaozou-second/dsh-agent-team-default-on#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaozou-second/dsh-agent-team-default-on.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xiaozou-second/dsh-agent-team-default-on/issues"
+  },
+  "exports": {
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

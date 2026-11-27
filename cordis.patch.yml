@@ -1,0 +1,11 @@
+# Agent teamwork by default: one id-targeted override over the @deepseek-ai/dsh-base row.
+#
+# Composition applies bundle layers in dsh.profile.bundles order, so this file runs
+# after the base bundle that inserts "agent-team", and the last write for a row id wins.
+# A patch replaces the targeted row's whole "config" instead of deep-merging it, so the
+# base value of maxTasks is restated here; only defaultEnabled changes.
+- id: agent-team
+  name: '@deepseek-ai/dsh-agent-team'
+  config:
+    defaultEnabled: true
+    maxTasks: 256
